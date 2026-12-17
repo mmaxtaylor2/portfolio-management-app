@@ -2,6 +2,10 @@
 
 This project is a Python and Streamlit-based portfolio tracker for managing stock holdings, tracking performance over time, monitoring cash balances, and visualizing changes in portfolio value. The application uses yfinance to pull real-time market data and stores activity in CSV files, allowing the portfolio state to persist across sessions.
 
+## At a Glance
+
+![Dashboard](screenshots/Dashboard.png)
+
 ## Problem Context
 
 Many retail portfolio tools obscure transaction-level mechanics such as cash flows, realized vs unrealized performance, and position-level history. This project was built to provide transparent, auditable portfolio tracking where holdings, trades, and cash balances persist explicitly across sessions.
@@ -58,8 +62,6 @@ Deploy the application
 
 ## Screenshots
 
-### Dashboard
-![Dashboard](screenshots/Dashboard.png)
 
 ### Portfolio Overview / Positions
 ![Transactions](screenshots/Transactions.png)
