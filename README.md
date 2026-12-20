@@ -1,8 +1,6 @@
 # Portfolio Management App
 
-**Skills:** Python (pandas, yfinance) · Streamlit · FIFO cost basis · cash ledger accounting
-
-**Keywords:** Portfolio management · Performance tracking · Cost basis accounting · Investment reporting · Python
+**Skills:** Python (pandas, yfinance) · Streamlit · FIFO cost basis · cash ledger accounting · portfolio management · performance tracking
 
 **[Live app](https://portfolio-management-app.streamlit.app)**
 
