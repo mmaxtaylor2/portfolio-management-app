@@ -2,6 +2,8 @@
 
 **Skills:** Python (pandas, yfinance) · Streamlit · FIFO cost basis · cash ledger accounting
 
+**Keywords:** Portfolio management · Performance tracking · Cost basis accounting · Investment reporting · Python
+
 **[Live app](https://portfolio-management-app.streamlit.app)**
 
 A portfolio tracker I built to see the mechanics that brokerage apps usually hide. Most of them don't show how cost basis, realized gains and cash actually move, so this one records every trade and cash entry in CSV files you can open and check.
